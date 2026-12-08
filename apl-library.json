@@ -1,0 +1,20 @@
+{
+  "name": "loguru_wrapper",
+  "package": "loguru_wrapper",
+  "version": "1.0.0",
+  "title": "مكتبة loguru_wrapper — مكتبة loguru_wrapper للغة APL للغة APL",
+  "description": "مكتبة loguru_wrapper للغة APL. كلمات عربية للغة APL تلف حزمة loguru_wrapper.",
+  "entry": "loguru_wrapper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "loguru_wrapper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "loguru_wrapper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-loguru_wrapper"
+}
