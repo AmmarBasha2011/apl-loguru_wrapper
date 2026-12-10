@@ -3,7 +3,7 @@
  "package": "loguru_wrapper",
  "version": "1.0.0",
  "title": "مكتبة loguru_wrapper للغة APL",
- "description": "مكتبة loguru_wrapper للغة APL. كلمات عربية للغة APL تلف حزمة loguru_wrapper.",
+ "description": "تغليف مكتبة loguru بأسماء عربية: أسماء الإطارات وتسجيل الاستثناءات.",
  "entry": "loguru_wrapper_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
