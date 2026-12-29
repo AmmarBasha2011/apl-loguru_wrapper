@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة loguru_wrapper للغة APL
 
 مكتبة loguru_wrapper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `loguru_wrapper`.
